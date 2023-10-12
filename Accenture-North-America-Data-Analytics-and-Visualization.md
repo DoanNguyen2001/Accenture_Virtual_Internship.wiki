@@ -1,16 +1,23 @@
-The client has sent through:
+# Background:
 
-7 data sets - each data set contains different columns and values
-A data model - this shows the relationships between all of the data sets, as well as any links that you can use to merge tables.
-There is a lot of information here and it’s easy to get lost in the data. So, to make sure you are using the right data to answer the business questions you’ll follow these steps:
+A few weeks after the initial presentation, the Retention Manager from a telecom company was impressed by the work done and reached out directly for assistance. The request is to create a dashboard focused on customer retention. Additionally, the telecom Retention Manager has scheduled a meeting with the engagement partner at PwC to address the following key points:
 
-* Requirements gathering
-* Data cleaning
-* Data modelling
+- The telecom industry faces challenges in acquiring and retaining customers.
+- The retention department's primary goal is to win back customers who have terminated their contracts.
+- The current approach is reactive, contacting customers post-contract termination. The objective is to develop a proactive method for early identification of at-risk customers.
+- Prior attempts at customer analysis using Excel were unproductive.
+- The aim is to obtain a more comprehensive and visually intuitive representation of customer data that can be easily comprehended by the management team.
 
-To clarify why you made this selection:
+The Retentions Manager has provided some relevant information in the resource section.
 
-The brief carefully it states that the client wanted to see “An analysis of their content categories showing the top 5 categories with the largest popularity”.
-As explained in the data model, popularity is quantified by the “Score” given to each reaction type.
-We therefore need data showing the content ID, category, content type, reaction type, and reaction score.
-So, to figure out popularity, we’ll have to add up which content categories have the largest score.
+# Task:
+
+The engagement partner has assigned the following responsibilities:
+
+1. Define appropriate Key Performance Indicators (KPIs) relevant to customer retention.
+
+2. Create a comprehensive dashboard customized for the Retention Manager. The dashboard should emphasize the identified KPIs and present customer retention data in a clear and user-friendly visual format.
+
+3. Compose a brief email to the engagement partner, outlining findings and recommending necessary improvements or changes based on the insights derived from the dashboard.
+
+The objective is to effectively fulfill these tasks and provide valuable insights to enhance customer retention strategies within the telecom company.
